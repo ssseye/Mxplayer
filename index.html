@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>افتح الكود من المتصفح ⚡</title>
+</head>
+<body>
+  <h3>واخيرا</h3>
+  <button id="open">اضغط عالزر يااهبل</button>
+  <script>
+    document.getElementById('open').addEventListener('click', openInMX);
+    function openInMX() {
+      const videoUrl = 'https://pixeldrain.com/api/file/QM444yyV';
+      const intentUri =
+        'intent:' + encodeURIComponent(videoUrl) +
+        '#Intent;action=android.intent.action.VIEW;' +
+        'type=video/*;' +
+        'package=com.mxtech.videoplayer.ad;' +
+        'S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.mxtech.videoplayer.ad;' +
+        'end';
+      window.location.href = intentUri;
+    }
+  </script>
+</body>
+</html>
